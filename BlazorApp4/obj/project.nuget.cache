@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "DezMLv1yCHc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\v-maiaustria\\source\\repos\\BlazorApp4\\BlazorApp4\\BlazorApp4.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\v-maiaustria\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\11.0.1\\microsoft.aspnetcore.app.internal.assets.11.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
